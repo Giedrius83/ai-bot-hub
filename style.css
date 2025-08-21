@@ -1,0 +1,169 @@
+/* Basic Reset & Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    min-height: 100vh;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header h1 {
+    font-size: 2.5em;
+    color: #00ff88;
+}
+
+/* Setup & Interface Sections */
+.setup-wizard, .main-interface {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h2 {
+    color: #00ff88;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(0, 255, 136, 0.3);
+    padding-bottom: 10px;
+}
+
+.interface-title {
+    text-align: center;
+    font-size: 1.8em;
+}
+
+/* Input & Buttons */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #00ff88;
+}
+
+.input-group input, .input-group textarea, .input-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus, .input-group textarea:focus, .input-group select:focus {
+    outline: none;
+    border-color: #00ff88;
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: linear-gradient(45deg, #00ff88, #00cc6a);
+    color: black;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 136, 0.2);
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+/* Status Messages */
+.status-message {
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: none;
+}
+.status-success { background: rgba(0,255,136,0.2); border: 1px solid #00ff88; color: #00ff88; }
+.status-error { background: rgba(255,68,68,0.2); border: 1px solid #ff4444; color: #ff4444; }
+
+/* Layout Grid */
+.control-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.control-panel h3 {
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+
+.bot-description {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 80px;
+    font-style: italic;
+    color: #ccc;
+}
+
+/* Output Console */
+.output-section {
+    margin-top: 30px;
+}
+
+.console {
+    background: #0a0a0a;
+    color: #eee;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Courier New', monospace;
+    min-height: 300px;
+    overflow-y: auto;
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    white-space: pre-wrap; /* Allows text to wrap */
+    word-wrap: break-word;
+}
+
+.console .placeholder {
+    color: #666;
+    font-style: italic;
+}
+
+@media (max-width: 800px) {
+    .control-grid {
+        grid-template-columns: 1fr;
+    }
+}
